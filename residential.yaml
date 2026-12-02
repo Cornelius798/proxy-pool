@@ -1,13 +1,13 @@
 # Proxy pool: liveness-checked nodes (subs-check + HTTP pipeline), no speed test, HK/JP/SG/TW/US only
 # Tier: residential subset: hosting=false and mobile=false per ip-api.com (home broadband exits only)
-# Working: 49
+# Working: 37
 
 proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (2)"
+  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (3)"
   password: dongtaiwang.com
   port: 20022
   server: 137.175.82.42
@@ -37,17 +37,16 @@ proxies:
   sni: docs.microsoft.com
   tls: true
   type: anytls
-- client-fingerprint: chrome
-  name: "\U0001F1ED\U0001F1F0_HK_\u9999\u6E2F_IPV4"
-  password: 0324fbc29561
+- name: "\U0001F1F9\U0001F1FC_TW_\u53F0\u6E7E_IPV4 (3)"
+  password: 2902c46c8493
   port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
+  server: rtifgjdr.df6h451rh.xin
+  servername: docs.microsoft.com
   skip-cert-verify: true
-  sni: images.ctfassets.net
+  sni: docs.microsoft.com
   tls: true
   type: anytls
-- name: "\U0001F1ED\U0001F1F0_HK_\u9999\u6E2F_IPV4 (2)"
+- name: "\U0001F1ED\U0001F1F0_HK_\u9999\u6E2F_IPV4"
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -60,7 +59,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (5)"
+  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (6)"
   password: dongtaiwang.com
   port: 20022
   server: 137.175.82.41
@@ -74,7 +73,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (6)"
+  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (7)"
   password: dongtaiwang.com
   port: 11008
   server: 38.6.222.132
@@ -88,7 +87,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (7)"
+  name: "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (8)"
   password: dongtaiwang.com
   port: 11008
   server: 38.6.222.131
@@ -98,15 +97,21 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-- name: "\U0001F1F3\U0001F1F1NL-\U0001F680@VPNine1"
-  password: 00e78e31-8898-4bb9-a772-98338e9721c5
-  port: 443
-  server: 153.52.144.31
-  skip-cert-verify: true
-  sni: netherlands.b240i4.apruxdomain.site
+- name: "\U0001F1ED\U0001F1F0234951 | \u26A1\uFE0FTelegram = t.me/S..."
+  password: alvin9999.com
+  port: 34567
+  server: quick.634570.xyz
+  skip-cert-verify: false
+  sni: quick.634570.xyz
   tls: false
   type: hysteria2
-- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 2"
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8[www.v2nodes.com] ss-US-1616..."
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.152.38
+  type: ss
+- name: "\U0001F1F9\U0001F1FC \u53F0\u6E7E3|@ripaojiedian"
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -114,77 +119,51 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: "\U0001F1FA\U0001F1F8US_3|1.1MB/s"
+- name: "\U0001F1FA\U0001F1F8US_2|2.0MB/s"
   password: l1tlrdx52v
   port: 62000
   server: 66.253.2.69
   type: socks5
   username: u_rb1dba2
-- name: "\U0001F1FA\U0001F1F8US_7|1.1MB/s"
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 5443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  tls: true
-  type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- client-fingerprint: chrome
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP"
-  network: tcp
-  port: 21001
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-  server: 510.150333.xyz
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- client-fingerprint: random
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 3"
-  network: tcp
-  port: 21003
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
-  server: 510.150333.xyz
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- client-fingerprint: chrome
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 4"
-  network: tcp
-  port: 21001
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-  server: 103.106.229.177
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- name: "\u7F8E\u56FD 255"
-  network: ws
-  packet-encoding: xudp
-  port: 8443
-  server: 38.107.236.166
-  servername: 3h-unitedstates3.09vpn.com
+- name: "\U0001F1FA\U0001F1F8US_6|2.2MB/s"
+  port: 9443
+  server: 38.95.111.226
   skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 48572af1-d091-457b-a86e-4a457e99927f
-  ws-opts:
-    headers:
-      Host: 3h-unitedstates3.09vpn.com
-    path: /vless/
+  x-toolall-mihomo: true
+- name: "\U0001F1FA\U0001F1F8US_10|2.0MB/s"
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  type: socks5
+  username: JzufiJ62
+- name: "\U0001F1EF\U0001F1F5JP_1|3.9MB/s"
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
 - alterId: 0
   cipher: auto
-  name: "\u7F8E\u56FD 301"
+  http-opts:
+    method: GET
+    path:
+    - /
+  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 15"
+  network: http
+  port: 44441
+  server: 192.220.47.85
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
+- alterId: 0
+  cipher: auto
+  name: "\u7F8E\u56FD 299"
   network: tcp
   port: 18000
   server: 38.110.1.246
@@ -193,7 +172,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: "\u7F8E\u56FD 386"
+  name: "\u7F8E\u56FD 809"
   network: tcp
   port: 1270
   server: 66.163.125.51
@@ -203,7 +182,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: "\u52A0\u62FF\u5927 009"
+  name: "\u52A0\u62FF\u5927 024"
   network: tcp
   port: 1270
   server: 38.64.138.187
@@ -213,7 +192,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: "\u7F8E\u56FD 418"
+  name: "\u7F8E\u56FD 831"
   network: tcp
   port: 1270
   server: 23.150.152.65
@@ -221,71 +200,45 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: "\u7F8E\u56FD 423"
-  network: tcp
-  port: 1270
-  server: 38.22.17.64
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: "\u7F8E\u56FD 424"
-  network: tcp
-  port: 1270
-  server: 38.22.17.251
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-38.22.17.129-0169 | 93.045MB"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.129
-  type: ss
-- cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-38.121.43.18-0134 | 77.762MB"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.18
-  type: ss
-- cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-38.121.43.225-0148 | 63.843MB"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.225
-  type: ss
-- cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-38.22.17.219-0178 | 63.25MB"
+  name: "\U0001F1FA\U0001F1F8US-38.22.17.219-0178 | 70.751MB"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.22.17.219
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-23.150.152.38-0191 | 39.012MB"
+  name: "\U0001F1FA\U0001F1F8US-38.22.17.129-0169 | 70.257MB"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.150.152.38
+  server: 38.22.17.129
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-216.106.178.169-0201 | 35.446MB"
+  name: "\U0001F1FA\U0001F1F8US-38.121.43.231-0182 | 67.729MB"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.231
+  type: ss
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8US-216.106.178.169-0201 | 64.954MB"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.106.178.169
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1FA\U0001F1F8US-38.121.43.231-0182 | 33.859MB"
+  name: "\U0001F1FA\U0001F1F8US-38.121.43.225-0148 | 64.736MB"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.121.43.231
+  server: 38.121.43.225
+  type: ss
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8US-38.121.43.18-0134 | 61.291MB"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.18
   type: ss
 - alterId: 0
   cipher: auto
-  name: "\U0001F1ED\U0001F1F0HK-156.245.232.239-5745 | 0.063MB"
+  name: "\U0001F1ED\U0001F1F0HK-156.245.232.239-5745 | 0.013MB"
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -295,134 +248,86 @@ proxies:
   uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   ws-opts:
     path: /
-- name: http_2
-  type: http
-  server: 220.128.223.136
-  port: 8082
-- name: http_5
+- name: http_3
   type: http
   server: 203.86.122.227
   port: 3128
-- name: http_7
-  type: http
-  server: 137.31.54.198
-  port: 9443
-- name: http_8
-  type: http
-  server: 160.251.176.185
-  port: 3128
-- name: http_9
-  type: http
-  server: 220.128.223.136
-  port: 8085
 - name: http_11
   type: http
-  server: 50.238.106.26
+  server: 180.34.95.17
+  port: 8080
+- name: http_15
+  type: http
+  server: 192.6.154.179
   port: 3128
-- name: http_13
+- name: http_21
   type: http
-  server: 137.31.55.10
-  port: 9443
-- name: http_14
-  type: http
-  server: 137.31.54.198
+  server: 177.3.207.6
   port: 80
-- name: http_18
-  type: http
-  server: 137.31.54.25
-  port: 9480
-- name: http_19
-  type: http
-  server: 216.125.18.67
-  port: 3128
-- name: http_20
-  type: http
-  server: 137.31.55.10
-  port: 9480
 - name: http_24
   type: http
-  server: 137.31.54.25
+  server: 137.31.54.52
+  port: 80
+- name: http_26
+  type: http
+  server: 137.31.54.52
+  port: 9480
+- name: http_27
+  type: http
+  server: 137.31.54.52
   port: 9443
 - name: http_28
   type: http
   server: 209.18.49.62
   port: 8080
+- name: http_31
+  type: http
+  server: 160.19.41.48
+  port: 80
 - name: http_33
   type: http
-  server: 176.111.37.5
-  port: 39811
-- name: http_34
-  type: http
-  server: 45.155.226.177
+  server: 163.44.126.97
   port: 3128
-- name: http_37
-  type: http
-  server: 137.31.55.11
-  port: 9480
-- name: http_38
-  type: http
-  server: 137.31.55.11
-  port: 9443
-- name: http_40
-  type: http
-  server: 137.31.55.11
-  port: 80
-- name: http_41
-  type: http
-  server: 137.31.54.198
-  port: 9480
 proxy-groups:
 - name: auto
   type: url-test
   proxies:
-  - "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (2)"
+  - "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (3)"
   - "\U0001F1F9\U0001F1FC_TW_\u53F0\u6E7E_IPV4"
   - "\U0001F1F9\U0001F1FC_TW_\u53F0\u6E7E_IPV4 (2)"
+  - "\U0001F1F9\U0001F1FC_TW_\u53F0\u6E7E_IPV4 (3)"
   - "\U0001F1ED\U0001F1F0_HK_\u9999\u6E2F_IPV4"
-  - "\U0001F1ED\U0001F1F0_HK_\u9999\u6E2F_IPV4 (2)"
-  - "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (5)"
   - "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (6)"
   - "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (7)"
-  - "\U0001F1F3\U0001F1F1NL-\U0001F680@VPNine1"
-  - "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 2"
-  - "\U0001F1FA\U0001F1F8US_3|1.1MB/s"
-  - "\U0001F1FA\U0001F1F8US_7|1.1MB/s"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 3"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 4"
-  - "\u7F8E\u56FD 255"
-  - "\u7F8E\u56FD 301"
-  - "\u7F8E\u56FD 386"
-  - "\u52A0\u62FF\u5927 009"
-  - "\u7F8E\u56FD 418"
-  - "\u7F8E\u56FD 423"
-  - "\u7F8E\u56FD 424"
-  - "\U0001F1FA\U0001F1F8US-38.22.17.129-0169 | 93.045MB"
-  - "\U0001F1FA\U0001F1F8US-38.121.43.18-0134 | 77.762MB"
-  - "\U0001F1FA\U0001F1F8US-38.121.43.225-0148 | 63.843MB"
-  - "\U0001F1FA\U0001F1F8US-38.22.17.219-0178 | 63.25MB"
-  - "\U0001F1FA\U0001F1F8US-23.150.152.38-0191 | 39.012MB"
-  - "\U0001F1FA\U0001F1F8US-216.106.178.169-0201 | 35.446MB"
-  - "\U0001F1FA\U0001F1F8US-38.121.43.231-0182 | 33.859MB"
-  - "\U0001F1ED\U0001F1F0HK-156.245.232.239-5745 | 0.063MB"
-  - http_2
-  - http_5
-  - http_7
-  - http_8
-  - http_9
+  - "\U0001F1FA\U0001F1F8_US_\u7F8E\u56FD_IPV4 (8)"
+  - "\U0001F1ED\U0001F1F0234951 | \u26A1\uFE0FTelegram = t.me/S..."
+  - "\U0001F1FA\U0001F1F8[www.v2nodes.com] ss-US-1616..."
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E3|@ripaojiedian"
+  - "\U0001F1FA\U0001F1F8US_2|2.0MB/s"
+  - "\U0001F1FA\U0001F1F8US_6|2.2MB/s"
+  - "\U0001F1FA\U0001F1F8US_10|2.0MB/s"
+  - "\U0001F1EF\U0001F1F5JP_1|3.9MB/s"
+  - "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 15"
+  - "\u7F8E\u56FD 299"
+  - "\u7F8E\u56FD 809"
+  - "\u52A0\u62FF\u5927 024"
+  - "\u7F8E\u56FD 831"
+  - "\U0001F1FA\U0001F1F8US-38.22.17.219-0178 | 70.751MB"
+  - "\U0001F1FA\U0001F1F8US-38.22.17.129-0169 | 70.257MB"
+  - "\U0001F1FA\U0001F1F8US-38.121.43.231-0182 | 67.729MB"
+  - "\U0001F1FA\U0001F1F8US-216.106.178.169-0201 | 64.954MB"
+  - "\U0001F1FA\U0001F1F8US-38.121.43.225-0148 | 64.736MB"
+  - "\U0001F1FA\U0001F1F8US-38.121.43.18-0134 | 61.291MB"
+  - "\U0001F1ED\U0001F1F0HK-156.245.232.239-5745 | 0.013MB"
+  - http_3
   - http_11
-  - http_13
-  - http_14
-  - http_18
-  - http_19
-  - http_20
+  - http_15
+  - http_21
   - http_24
+  - http_26
+  - http_27
   - http_28
+  - http_31
   - http_33
-  - http_34
-  - http_37
-  - http_38
-  - http_40
-  - http_41
   url: http://www.gstatic.com/generate_204
   interval: 300
